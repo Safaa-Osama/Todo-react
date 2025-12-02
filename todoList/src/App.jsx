@@ -4,7 +4,6 @@ import { FaRegTrashAlt } from 'react-icons/fa';
 function App() {
   const [todos, setTodos] = useState([]);
   const inputRef = useRef();
-  const [inputValue, setInputValue] = useState("");
 
   const addTodo = () => {
     const text = inputRef.current.value;
